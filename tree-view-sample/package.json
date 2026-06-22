@@ -229,8 +229,8 @@
 		"@types/node": "^16.11.7",
 		"@types/rimraf": "^2.0.2",
 		"@types/vscode": "^1.67.0",
-		"@typescript-eslint/eslint-plugin": "^5.19.0",
-		"@typescript-eslint/parser": "^5.19.0",
+		"@typescript-eslint/eslint-plugin": "^8.61.1",
+		"@typescript-eslint/parser": "^8.61.1",
 		"eslint": "^8.13.0",
 		"typescript": "^4.7.2"
 	},
